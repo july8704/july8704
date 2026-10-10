@@ -29,7 +29,7 @@ Me apasiona el impacto de los datos en la toma de decisiones. Trabajo con pipeli
 
 ### Coordinador de Análisis de Mercados
 **Willow Pharma** (laboratorio farmacéutico) · 2026 – Actualidad
-**Representaciones Gaffer** (grupo empresarial con operaciones en Colombia, Panamá y México) · oct. 2023 – 2026
+**Representaciones Gaffel** (grupo empresarial con operaciones en Colombia, Panamá y México) · oct. 2023 – 2026
 *Medellín, Colombia*
 
 Inteligencia de mercados para un grupo que comercializa materias primas y medicamentos, con presencia en Colombia, México y Panamá. En 2026 pasé a Willow Pharma, el laboratorio del grupo, con el mismo rol y las mismas áreas atendidas: ventas, compras, logística y recursos humanos.
@@ -44,7 +44,7 @@ Inteligencia de mercados para un grupo que comercializa materias primas y medica
 
 **Logros destacados**
 - 🧑‍🏫 **Transformé la capacidad del equipo**: pasamos de trabajar solo con Excel a usar Power BI, Python y SQL, con una parte importante de la data ya en bases de datos SQL.
-- 📉 **Reduje la demanda de reportes manuales**: los tableros de control disminuyeron las solicitudes de reportes de cerca de 80 a entre 40 y 50 por mes.
+- 📉 **Reduje la demanda de reportes manuales**: los dashboards que desarrollé redujeron las solicitudes de reportes de cerca de 80 a entre 40 y 50 por mes.
 - ✅ **Implementé criterios de calidad de datos** en los archivos y procesos del área, que antes no los tenían.
 - 🏛️ **Creé el Comité de Gobernanza de Datos**: propuse mesas de trabajo y un comité interdisciplinario para atacar un problema histórico de calidad de datos. Hoy lleva más de un año funcionando.
 - 💊 **Creé el Comité de Productos de Interés**, también por iniciativa propia.
@@ -52,7 +52,7 @@ Inteligencia de mercados para un grupo que comercializa materias primas y medica
 
 ### Miembro fundador — Data0808.com
 oct. 2022 – Actualidad · Medellín
-- [1–2 líneas sobre qué hace Data0808 y tu rol]
+- Espacio donde publico y comparto conocimiento sobre datos y lo que voy aprendiendo. Boletín: [Data0808 en LinkedIn](https://www.linkedin.com/newsletters/data0808-6979231209469976576/)
 
 ### Business Intelligence Analyst — Siigo
 may. 2022 – sep. 2022 · Ecuador
