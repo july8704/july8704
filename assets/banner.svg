@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Julio César Correa Archibold — Analista de Datos, BI e Ingeniería de Datos">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1f3a"/>
+      <stop offset="1" stop-color="#0f766e"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="260" fill="url(#bg)"/>
+  <g opacity="0.18" stroke="#ffffff" stroke-width="1">
+    <path d="M0 200 H1200 M0 150 H1200 M0 100 H1200 M0 50 H1200"/>
+  </g>
+  <g opacity="0.35" fill="#5eead4">
+    <rect x="760" y="150" width="34" height="70" rx="4"/>
+    <rect x="810" y="120" width="34" height="100" rx="4"/>
+    <rect x="860" y="135" width="34" height="85" rx="4"/>
+    <rect x="910" y="85" width="34" height="135" rx="4"/>
+    <rect x="960" y="100" width="34" height="120" rx="4"/>
+    <rect x="1010" y="55" width="34" height="165" rx="4"/>
+    <rect x="1060" y="70" width="34" height="150" rx="4"/>
+  </g>
+  <polyline points="777,140 827,110 877,125 927,75 977,90 1027,45 1077,60" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
+  <text x="60" y="115" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="52" font-weight="700" fill="#ffffff">Julio César Correa Archibold</text>
+  <text x="60" y="165" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" fill="#ccfbf1">Analista de Datos · Business Intelligence · Ingeniería de Datos</text>
+  <text x="60" y="205" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" fill="#99f6e4">Medellín, Colombia</text>
+</svg>
