@@ -87,6 +87,14 @@ sep. 2016 – dic. 2018 · Bogotá
 - Certificaciones de datos: Process Data from Dirty to Clean · Share Data Through the Art of Visualization · Data Analysis with R Programming · Python
 - Inglés: nivel profesional (EC Boston)
 
+## ⚽ Proyecto destacado — Portal Visión Pro Sports
+
+Mi emprendimiento graba y transmite partidos de fútbol formativo en Medellín. Construí su portal de punta a punta: ingesta automática de la programación de la LAF y DIFUTBOL, asignación de 2 cámaras con tiempos de traslado reales (OSRM), transmisiones con la API de YouTube Live, pagos con Wompi y ePayco, y un portal para clientes. Lo desarrollé con agentes de IA guiados por especificación: 44 reglas de negocio y más de 700 pruebas automatizadas.
+
+*Django · PostgreSQL · Celery · HTMX · Docker*
+
+👉 **[Leer el caso de estudio](https://github.com/july8704/vision-pro-sports-portal)**
+
 ## 🚀 Hobby projects — Datos abiertos de Colombia (datos.gov.co)
 
 Cada proyecto sigue el mismo flujo: **extracción automática por API → dashboard HTML → dashboard en Power BI conectado por MCP → chatbot para consultar los datos.**
